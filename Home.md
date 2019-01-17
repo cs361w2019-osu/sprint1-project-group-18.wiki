@@ -1,1 +1,1 @@
-Go to the other page mate
+Wyatt Deck (phone: 541-671-3525)
