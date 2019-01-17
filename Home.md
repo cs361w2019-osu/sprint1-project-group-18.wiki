@@ -1,1 +1,1 @@
-Wyatt Deck (phone: 541-671-3525)
+Wyatt Deck (phone: 541-671-3525)(email: deckw@oregonstate.edu)
