@@ -1,1 +1,1 @@
-Welcome to the sprint1-project-group-18 wiki!
+Go to the other page mate
