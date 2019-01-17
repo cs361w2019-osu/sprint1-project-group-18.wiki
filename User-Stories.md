@@ -1,1 +1,1 @@
-[USER STORIES HERE]
+[Ship placement](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Ship-Placing)
