@@ -1,7 +1,0 @@
-Peeps:
-* Wyatt Deck (phone: 541-671-3525)(email: deckw@oregonstate.edu)
-* Blaise Takushi (phone: 808-439-9619)(email: takushib@oregonstate.edu)
-
-
-Other Stuff
-* [User Stories](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/User-Stories)
