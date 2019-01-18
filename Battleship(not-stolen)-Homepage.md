@@ -1,5 +1,6 @@
 Peeps:
 * Wyatt Deck (phone: 541-671-3525)(email: deckw@oregonstate.edu)
+* Blaise Takushi (phone: 808-439-9619)(email: takushib@oregonstate.edu)
 
 
 Other Stuff
