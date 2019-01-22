@@ -5,3 +5,5 @@
 [Hit/Miss Tracker](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Hit-Miss-Tracker)
 
 [Board class](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Board)
+
+[Ship Creation](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Ship-Creation)
