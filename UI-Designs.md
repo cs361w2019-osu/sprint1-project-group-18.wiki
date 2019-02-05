@@ -7,8 +7,9 @@ I don't know how to put them here properly, but I do have them on paper and in p
 ![](https://i.imgur.com/LVgvsSg.jpg?1)
 
 # Blaise's Designs 
-![](https://imgur.com/a/fKXtZ3n)
-![](file:///Users/Blaise/Downloads/IMG_0975.jpg)
+![](https://i.imgur.com/JOlLK3r.jpg)
+![](https://i.imgur.com/pjWeoG7.jpg)
+![](https://i.imgur.com/EmkMu6k.jpg)
 
 # Isaac's Designs 
 [images here]
