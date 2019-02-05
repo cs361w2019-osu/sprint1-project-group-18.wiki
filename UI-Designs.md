@@ -1,5 +1,7 @@
 # Wyatt's Designs
-I don't know how to put them here properly, but I do have them on paper and in picture form.
+![WD design 1](https://imgur.com/a/i5ulV0s)
+![WD Design 2](https://imgur.com/a/8jGEfGl)
+![WD design 3](https://imgur.com/a/mwGitBx)
 
 # Thomas's Designs
 ![](https://i.imgur.com/GoSRF46.jpg)
