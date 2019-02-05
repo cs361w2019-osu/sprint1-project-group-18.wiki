@@ -1,7 +1,7 @@
 # Wyatt's Designs
-![WD design 1](https://imgur.com/a/i5ulV0s)
-![WD Design 2](https://imgur.com/a/8jGEfGl)
-![WD design 3](https://imgur.com/a/mwGitBx)
+![WD design 1](https://i.imgur.com/9sUiz0M.jpg)
+![WD Design 2](https://i.imgur.com/B7HcRuK.jpg)
+![WD design 3](https://i.imgur.com/qEztoa3.jpg)
 
 # Thomas's Designs
 ![](https://i.imgur.com/GoSRF46.jpg)
