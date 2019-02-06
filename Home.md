@@ -6,7 +6,8 @@
 **Sprint 2**
 * [UI Designs to be voted on](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/UI-Designs)
 * [Target User/Platform](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Target-User-and-Platform)
-
+* [Best 3 Designs]()
+* [Best Designs]()
 Peeps:
 * Wyatt Deck (phone: 541-671-3525)(email: deckw@oregonstate.edu)
 * Blaise Takushi (phone: 808-439-9619)(email: takushib@oregonstate.edu)
