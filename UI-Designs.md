@@ -14,4 +14,6 @@
 ![](https://i.imgur.com/EmkMu6k.jpg)
 
 # Isaac's Designs 
-[images here]
+![](https://i.imgur.com/O0IjgCo.jpg)
+![](https://i.imgur.com/jaZqpMV.jpg)
+![](https://i.imgur.com/Yq2Nqrr.jpg)
