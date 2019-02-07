@@ -7,7 +7,7 @@
 * [UI Designs to be voted on](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/UI-Designs)
 * [Target User/Platform](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Target-User-and-Platform)
 * [Best 3 Designs](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Best-3-Designs)
-* [Best Designs](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Best-Design)
+* [Best Design](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Best-Design)
 
 Peeps:
 * Wyatt Deck (phone: 541-671-3525)(email: deckw@oregonstate.edu)
