@@ -11,7 +11,7 @@
 * [Usability](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/UI-Usability)
 
 **Sprint 3**
-
+* [User Stories](https://github.com/cs361w2019-osu/sprint1-project-group-18/wiki/Sprint-3-user-Stories)
 
 Peeps:
 * Wyatt Deck (phone: 541-671-3525)(email: deckw@oregonstate.edu)
