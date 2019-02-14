@@ -20,4 +20,4 @@ The center square must be on the board, but there are no other requirements for 
 The player receives an alert telling them to sink a ship.
 
 ## What if a previously hit square is scanned?
-Hits and Misses are prioritized.
+Hits and Misses are prioritized, and will stay displaying white or red after a scan.
