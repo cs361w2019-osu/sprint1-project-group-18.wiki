@@ -11,7 +11,7 @@ Randomly per ship upon placement
 
 
 # Sonar Pulse
-As a player, I want to be able to use a sonar pulse to find enemy ships in a large area so that I have more actions I can take.
+As a player, I want to be able to use a sonar pulse to find enemy ships in a large area so that I have more option of actions I can take.
 
 ## Where can you use the sonar?
 The center square must be on the board, but there are no other requirements for placement. It can only be used if at least one enemy ship has been sunk. 
