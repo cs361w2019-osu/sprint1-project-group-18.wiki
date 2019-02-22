@@ -7,8 +7,10 @@ The first time a captain's quarters is hit, the square turns red. Any red square
 ### How will captain's quarters' placement be decided?
 Randomly per ship upon placement
 
-##Tests
-
+## Tests
+* Players can attack hit squares multiple times
+* Ships are sunk when CQ is destroyed
+* Armored CQs that 2 hits
 
 
 # Sonar Pulse
@@ -20,5 +22,10 @@ The center square must be on the board, but there are no other requirements for 
 ### What if the player tries to use sonar while a ship is not sunk?
 The player receives an alert telling them to sink a ship.
 
-## What if a previously hit square is scanned?
+### What if a previously hit square is scanned?
 Hits and Misses are prioritized, and will stay displaying white or red after a scan.
+
+## Tests
+* Sonar button can not clicked while no ships have been sunk
+* Sonar can only be used twice
+* Hit and Miss colors take priority over sonar pulse colors 
