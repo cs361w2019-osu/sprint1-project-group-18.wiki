@@ -11,6 +11,7 @@ As a player, I want a ship type that can be placed underwater or on the surface 
 As a player, I want a weapon type that can hit underwater targets so I can counter submarines
 
 ### How is hitting two ships displayed?
+Hitting multiple ships acts as normal. It does not specify if multiple ships were hit.
 
 ## Moving the fleet
 A a player, I want to be able to move my ships so I can be more strategic with my gameplay.
