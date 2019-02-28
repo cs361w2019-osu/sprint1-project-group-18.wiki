@@ -1,5 +1,5 @@
 Class Diagram (Before)
-
+![Class Diagram](https://imgur.com/wjApdb2.png)
 Class Diagram (After)
 
 State Diagram (After)
