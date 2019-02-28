@@ -2,13 +2,13 @@
 As a player, I want a ship type that can be placed underwater or on the surface to add extra depth (😘) to the gameplay. 
 
 ### How do you tell the sub to be on the surface or underwater?
-
+We could create an underWater boolean in the Ship class to let the game know if sub is submerged or not.
 ### What square is used to place a sub?
-
+Opposite end of submarine's captains quarters.
 ### How does rotating a sub work?
-
+Rotate same as other ships.
 ### The captain's quarters are static. Is it displayed in some way?
-
+Should be displayed the same as sprint 3.
 ## Space Laser
 As a player, I want a weapon type that can hit underwater targets so I can counter submarines
 
