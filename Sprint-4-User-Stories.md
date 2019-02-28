@@ -17,3 +17,5 @@ Hitting multiple ships acts as normal. It does not specify if multiple ships wer
 A a player, I want to be able to move my ships so I can be more strategic with my gameplay.
 
 ### How does moving the fleet change how hits/misses are displayed?
+
+### Do sunk ships move, and if they don't, do they prevent other ships from moving?
