@@ -3,6 +3,8 @@ As a player, I want a ship type that can be placed underwater or on the surface 
 
 ### How do you tell the sub to be on the surface or underwater?
 
+### What square is used to place a sub?
+
 ### How does rotating a sub work?
 
 ### The captain's quarters are static. Is it displayed in some way?
