@@ -16,8 +16,10 @@ As a player, I want a weapon type that can hit underwater targets so I can count
 Hitting multiple ships acts as normal. It does not specify if multiple ships were hit.
 
 # Moving the fleet
-A a player, I want to be able to move my ships so I can be more strategic with my gameplay.
+As a player, I want to be able to move my ships so I can be more strategic with my gameplay.
 
 ### How does moving the fleet change how hits/misses are displayed?
 
 ### Do sunk ships move, and if they don't, do they prevent other ships from moving?
+
+### How does moving submarines and surface ships interact?
