@@ -19,7 +19,8 @@ Hitting multiple ships acts as normal. It does not specify if multiple ships wer
 As a player, I want to be able to move my ships so I can be more strategic with my gameplay.
 
 ### How does moving the fleet change how hits/misses are displayed?
-
+The hits on a ship will move correspondingly to a shift in the fleet, keeping the red square on the ship. A miss will stay in the same block unless a ship is moved on top of that.  
 ### Do sunk ships move, and if they don't, do they prevent other ships from moving?
-
+Yes sunk ships will move, and they do not prevent other ships from moving.
 ### How does moving submarines and surface ships interact?
+The subs will move accordingly with the fleet. If there is a ship that cannot be moved (i.e at the edge) and a sub would overlap with it, the sub will not go under the ship. 
