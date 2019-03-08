@@ -3,6 +3,6 @@ Class Diagram (Before) (Thomas)
 Class Diagram (After)
 ![](https://i.imgur.com/zdu0idG.jpg)
 State Diagram (After)
-
+![](https://imgur.com/9n8D76H)
 Sequence Diagram (After) (Wyatt)
 ![Sequence Diagram](https://i.imgur.com/LI6wgiU.png)
